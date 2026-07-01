@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Document parsing
+python-docx>=0.8.11
+
+# NLP / Semantic Similarity
+sentence-transformers>=2.2.0
+
+# Learning-to-Rank
+lightgbm>=4.0.0
+xgboost>=2.0.0
+
+# Profiling
+psutil>=5.9.0
+
+# Streamlit demo
+streamlit>=1.28.0
+
+# Optional: for development
+pytest>=7.0.0
